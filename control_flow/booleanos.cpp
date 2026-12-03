@@ -16,4 +16,6 @@ int main() {
 
     std::cout << codingIsFun << std::endl;
     std::cout << codingIsNotFun << std::endl;
+
+    return 0;
 }
