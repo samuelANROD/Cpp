@@ -39,9 +39,9 @@ Cada diretório representa um tema estudado, contendo exemplos e exercícios em 
 
 ### Fundamentos
 - [x] Hello World
-- [ ] Variáveis e tipos de dados
-- [ ] Operadores
-- [ ] Condicionais
+- [x] Variáveis e tipos de dados
+- [x] Operadores
+- [x] Condicionais
 - [ ] Laços de repetição
 - [ ] Arrays e strings
 - [ ] Funções
@@ -73,7 +73,7 @@ Cada diretório representa um tema estudado, contendo exemplos e exercícios em 
 - **Linguagem:** C++
 - **Padrão:** C++20
 - **Sistema:** Linux (NixOS)
-- **IDE:** CLion
+- **IDE:** VScodium
 - **Compilador:** GCC
 - **Build system:** CMake
 
