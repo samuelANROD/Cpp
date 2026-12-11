@@ -24,3 +24,9 @@ add_executable(bool control_flow/booleanos.cpp)
 add_executable(if_else control_flow/if_else.cpp)
 
 add_executable(switch control_flow/switch.cpp)
+
+add_executable(do_while loops/do_while.cpp)
+
+add_executable(while loops/while.cpp)
+
+add_executable(for loops/for.cpp)
