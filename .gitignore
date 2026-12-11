@@ -1,14 +1,25 @@
 # CLion
 .idea/
 
+# VSCodium / VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
 # CMake
 cmake-build-*/
 build/
+out/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
 Makefile
 compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Clangd cache
+.cache/
 
 # Compiled binaries and object files
 *.o
@@ -21,5 +32,12 @@ compile_commands.json
 
 # Debug files
 *.dSYM/
+*.pdb
+*.ilk
 core
 core.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
