@@ -30,3 +30,5 @@ add_executable(do_while loops/do_while.cpp)
 add_executable(while loops/while.cpp)
 
 add_executable(for loops/for.cpp)
+
+add_executable(array arrays/array_basic.cpp)
