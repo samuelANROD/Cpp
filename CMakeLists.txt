@@ -21,6 +21,8 @@ add_executable(operators sintax_and_basic/operators.cpp)
 
 add_executable(structure sintax_and_basic/structure.cpp)
 
+add_executable(enumeration sintax_and_basic/enumeration.cpp)
+
 add_executable(bool control_flow/booleanos.cpp)
 
 add_executable(if_else control_flow/if_else.cpp)
