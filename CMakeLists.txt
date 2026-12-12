@@ -19,6 +19,8 @@ add_executable(conversion sintax_and_basic/conversion.cpp)
 
 add_executable(operators sintax_and_basic/operators.cpp)
 
+add_executable(structure sintax_and_basic/structure.cpp)
+
 add_executable(bool control_flow/booleanos.cpp)
 
 add_executable(if_else control_flow/if_else.cpp)
