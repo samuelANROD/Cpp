@@ -34,8 +34,8 @@ int main () {
     }
     
     // percorrendo arrays:
-    int myNumbers[5] = {10, 20, 30, 40, 50};
-    for (int num : myNumbers) {
+    int myNum[5] = {10, 20, 30, 40, 50};
+    for (int num : myNum) {
         std::cout << num << "\n";
     }
 
