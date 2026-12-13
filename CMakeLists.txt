@@ -56,3 +56,5 @@ add_executable(function functions/function.cpp)
 add_executable(return functions/return.cpp)
 
 add_executable(pass_by_reference functions/pass_by_reference.cpp)
+
+add_executable(pass functions/pass.cpp)
