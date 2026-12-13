@@ -42,9 +42,9 @@ Cada diretório representa um tema estudado, contendo exemplos e exercícios em 
 - [x] Variáveis e tipos de dados
 - [x] Operadores
 - [x] Condicionais
-- [ ] Laços de repetição
-- [ ] Arrays e strings
-- [ ] Funções
+- [x] Laços de repetição
+- [x] Arrays e strings
+- [x] Funções
 - [ ] Ponteiros e referências
 
 ### Intermediário
