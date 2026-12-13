@@ -5,6 +5,8 @@ project(Cpp LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+# BASIC AND SINTAX 
+
 add_executable(Hello_World Hello_World/main.cpp)
 
 add_executable(arithmetic sintax_and_basic/arithmetic.cpp)
@@ -25,11 +27,15 @@ add_executable(enumeration sintax_and_basic/enumeration.cpp)
 
 add_executable(reference sintax_and_basic/reference.cpp)
 
+# CONTROL FLOW(CONDITIONALS)
+
 add_executable(bool control_flow/booleanos.cpp)
 
 add_executable(if_else control_flow/if_else.cpp)
 
 add_executable(switch control_flow/switch.cpp)
+
+# LOOPS
 
 add_executable(do_while loops/do_while.cpp)
 
@@ -37,9 +43,13 @@ add_executable(while loops/while.cpp)
 
 add_executable(for loops/for.cpp)
 
+# ARRAYS
+
 add_executable(array arrays/array_basic.cpp)
 
 add_executable(get_array_size arrays/get_array_size.cpp)
+
+# FUNCTIONS
 
 add_executable(function functions/function.cpp)
 
