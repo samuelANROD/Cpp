@@ -42,3 +42,5 @@ add_executable(array arrays/array_basic.cpp)
 add_executable(get_array_size arrays/get_array_size.cpp)
 
 add_executable(function functions/function.cpp)
+
+add_executable(return functions/return.cpp)
