@@ -12,7 +12,7 @@ void date() {
     std::cout << "qual sua idade: ";
     std::cin >> year;
 
-    std::cout << "ola " << name << " você tem " << year << " de idade";
+    std::cout << "ola " << name << " você tem " << year << " de idade" << "\n";
 }
 
 //em vez de declarar variavel dentro da função vc pode declarar como parametro assim:
@@ -26,7 +26,8 @@ int main() {
     date();
 
     std::cout << "-----------------------------\n";
-    
+
     //assim é criado dentro é chamado de parametro da função
+    std::cout << "nome: ";
     test("sam");
 }
