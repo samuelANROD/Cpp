@@ -14,6 +14,11 @@ int main() {
     if (std::cin.fail()) {
         std::cout << "erro digite um numero inteiro";
     }
+
+    //mais tipos de erros:
+    //std::cin.clear()      Limpa o estado de erro do cin.
+    //std::cin.ignore()     Descarta caracteres pendentes na entrada.
+    //std::runtime_error    Exceção de erro em tempo de execução.
     
     return 0;
 }
