@@ -30,6 +30,7 @@ add_executable(reference sintax_and_basic/reference.cpp)
 # ERRO HANDLING
 
 add_executable(try_catch error_handling/try_catch.cpp)
+add_executable(fail error_handling/fail.cpp)
 
 # CONTROL FLOW(CONDITIONALS)
 
