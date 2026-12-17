@@ -27,6 +27,10 @@ add_executable(enumeration sintax_and_basic/enumeration.cpp)
 
 add_executable(reference sintax_and_basic/reference.cpp)
 
+# ERRO HANDLING
+
+add_executable(try_catch error_handling/try_catch.cpp)
+
 # CONTROL FLOW(CONDITIONALS)
 
 add_executable(bool control_flow/booleanos.cpp)
