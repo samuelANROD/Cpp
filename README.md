@@ -48,8 +48,8 @@ Cada diretório representa um tema estudado, contendo exemplos e exercícios em 
 - [ ] Ponteiros e referências
 
 ### Intermediário
-- [ ] Programação Orientada a Objetos
-- [ ] Classes e objetos
+- [x] Programação Orientada a Objetos
+- [x] Classes e objetos
 - [ ] Herança e polimorfismo
 - [ ] Gerenciamento de memória
 - [ ] STL
