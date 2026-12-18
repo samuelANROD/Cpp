@@ -70,3 +70,7 @@ add_executable(return_types functions/return_types.cpp)
 add_executable(scope functions/scope.cpp)
 
 add_executable(lambda functions/lambda.cpp)
+
+# OOP
+
+add_executable(class_obj OOP/class_obj.cpp)
