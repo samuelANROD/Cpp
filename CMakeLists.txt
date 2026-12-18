@@ -74,3 +74,5 @@ add_executable(lambda functions/lambda.cpp)
 # OOP
 
 add_executable(class_obj OOP/class_obj.cpp)
+
+add_executable(methods OOP/methods.cpp)
