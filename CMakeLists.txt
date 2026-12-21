@@ -27,6 +27,8 @@ add_executable(enumeration sintax_and_basic/enumeration.cpp)
 
 add_executable(reference sintax_and_basic/reference.cpp)
 
+add_executable(pointers sintax_and_basic/pointers.cpp)
+
 # ERRO HANDLING
 
 add_executable(try_catch error_handling/try_catch.cpp)
