@@ -78,3 +78,5 @@ add_executable(class_obj OOP/class_obj.cpp)
 add_executable(methods OOP/methods.cpp)
 
 add_executable(constructors OOP/constructors.cpp)
+
+add_executable(destructors OOP/destructors.cpp)
