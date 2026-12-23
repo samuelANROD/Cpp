@@ -12,6 +12,8 @@ int main() {
 
     myObj.x = 25; // por isso que isso funciona e o de baixo não
     //myObj.y = 50; privado não pode ser modificada
+
+    std::cout << myObj.x;
     
     return 0;
 }
