@@ -94,3 +94,5 @@ add_executable(friend_function OOP/friend_function.cpp)
 add_executable(inheritance OOP/inheritance.cpp)
 
 add_executable(inheritance_multilevel OOP/inheritance_multilevel.cpp)
+
+add_executable(inheritance_multiple OOP/inheritance_multiple.cpp)
