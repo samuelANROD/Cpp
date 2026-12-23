@@ -88,3 +88,5 @@ add_executable(pointers_OOP OOP/pointers_OOP.cpp)
 add_executable(access OOP/access.cpp)
 
 add_executable(encapsulation OOP/encapsulation.cpp)
+
+add_executable(friend_function OOP/friend_function.cpp)
