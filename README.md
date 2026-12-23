@@ -1,28 +1,32 @@
-# C++: Meu Caderno de Estudos
+# C++ — My Programming Studies
 
-Bem-vindo ao meu repositório de estudos de C++.
+<p align="center">
+  <img src="resources/cpp.png" width="85" align="right" alt="C++ logo">
+</p>
 
-Aqui reúno tudo o que aprendo sobre C++: desde os fundamentos da linguagem até conceitos avançados, ferramentas e projetos práticos. A ideia é documentar minha evolução, armazenando exemplos, exercícios e projetos.
+Welcome to my C++ study repository!
 
-> **Em construção constante.** Este repositório crescerá junto com meus estudos.
+This repository documents my learning journey with C++, covering programming fundamentals, memory management, Object-Oriented Programming, data structures, and modern C++ features.
 
----
-
-## Objetivo
-
-Construir uma base sólida em C++, explorando:
-
-- Fundamentos da linguagem
-- Gerenciamento de memória
-- Programação Orientada a Objetos
-- Standard Template Library (STL)
-- Templates e recursos modernos do C++
-- Estruturas de dados e algoritmos
-- Projetos práticos
+The goal is to develop a solid understanding of the language while building practical skills through examples, exercises, and projects.
 
 ---
 
-## Estrutura do repositório
+## Objectives
+
+Develop and document my C++ knowledge through:
+
+- Programming fundamentals and syntax.
+- Memory management and pointers.
+- Object-Oriented Programming (OOP).
+- Standard Template Library (STL).
+- Data structures and algorithms.
+- Modern C++ features.
+- Practical projects.
+
+---
+
+## Repository Structure
 
 ```text
 C++/
@@ -31,56 +35,68 @@ C++/
 └── ...
 ```
 
-Cada diretório representa um tema estudado, contendo exemplos e exercícios em arquivos `.cpp`.
+Each directory represents a specific subject, containing examples and exercises written in `.cpp` files.
 
 ---
 
-## Roadmap de estudos
+## Study Roadmap
 
-### Fundamentos
+### Fundamentals
+
 - [x] Hello World
-- [x] Variáveis e tipos de dados
-- [x] Operadores
-- [x] Condicionais
-- [x] Laços de repetição
-- [x] Arrays e strings
-- [x] Funções
-- [ ] Ponteiros e referências
+- [x] Variables and data types
+- [x] Operators
+- [x] Conditional statements
+- [x] Loops
+- [x] Arrays and strings
+- [x] Functions
+- [x] Pointers and references
 
-### Intermediário
-- [x] Programação Orientada a Objetos
-- [x] Classes e objetos
-- [ ] Herança e polimorfismo
-- [ ] Gerenciamento de memória
-- [ ] STL
+### Intermediate Concepts
+
+- [x] Object-Oriented Programming (OOP)
+- [x] Classes and objects
+- [x] Constructors and destructors
+- [x] Encapsulation
+- [x] Inheritance
+- [ ] Polymorphism
+- [ ] Memory management
+- [ ] Standard Template Library (STL)
 - [ ] Templates
-- [ ] Tratamento de exceções
-- [ ] Arquivos
+- [ ] Exception handling
+- [ ] File handling
 
-### Avançado
+### Advanced Concepts
+
 - [ ] Smart pointers
 - [ ] Move semantics
-- [ ] Concorrência e threads
-- [ ] Recursos modernos do C++
+- [ ] Concurrency and threads
+- [ ] Modern C++ features
 
-### Projetos
-- [ ] Primeiro projeto de portfólio
+### Projects
 
----
-
-## Ambiente
-
-- **Linguagem:** C++
-- **Padrão:** C++20
-- **Sistema:** Linux (NixOS)
-- **IDE:** VScodium
-- **Compilador:** GCC
-- **Build system:** CMake
+- [ ] First portfolio project
 
 ---
 
-## Autor
+## Development Environment
+
+- **Language:** C++
+- **Standard:** C++20
+- **Operating System:** NixOS (Linux)
+- **IDE:** VSCodium
+- **Compiler:** GCC
+- **Build System:** CMake
+- **Version Control:** Git
+
+---
+
+## Author
 
 **Samuel**
 
 GitHub: [@samuelANROD](https://github.com/samuelANROD)
+
+---
+
+*This repository is continuously evolving as I explore new concepts, tools, and applications of C++.*
