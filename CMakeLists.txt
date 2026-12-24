@@ -98,3 +98,5 @@ add_executable(inheritance_multilevel OOP/inheritance_multilevel.cpp)
 add_executable(inheritance_multiple OOP/inheritance_multiple.cpp)
 
 add_executable(polymorphism OOP/polymorphism.cpp)
+
+add_executable(class_abstract OOP/class_abstract.cpp)
